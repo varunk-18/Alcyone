@@ -1,0 +1,12 @@
+/* service-text-box-css-start */
+.service_textbox  .textBox_content { width: 100%; height: auto; padding: 3rem 3rem 1rem 3rem;  background: var(--white_gradient1); border-radius: var(--br_md); position: relative; text-align: center; }
+.service_textbox { margin-top: -3rem; }
+.service_textbox .textBox_content p { line-height: 1.3;width: 100%;margin-bottom: 1rem;font-size: var(--fs_xl); }
+.service_textbox .textBox_content p:last-child { margin-bottom: 0; }
+.service_textbox .textBox_content p .bold_text{ font-weight: var(--fw_700); color: var(--text_blue); }
+@media screen and (max-width: 1600px) { .service_textbox .textBox_content { padding: 2.5rem 2.5rem 1rem 2.5rem;  } .service_textbox .textBox_content p { font-size: var(--fs_xl); margin-bottom: 1rem; } }
+@media screen and (max-width: 1400px) { .service_textbox .textBox_content p{font-size: var(--fs_lg);} }
+@media screen and (max-width: 1200px) { .service_textbox .textBox_content p { font-size: var(--fs_md); margin-bottom: .75rem; } }  
+@media screen and (max-width: 991px) { .service_textbox .textBox_content { padding: 2rem 2rem 1rem 2rem; } }
+@media screen and (max-width: 576px) {.service_textbox .textBox_content { padding: 1.5rem 1.5rem .75rem 1.5rem; }}
+/* service-text-box-css-end */

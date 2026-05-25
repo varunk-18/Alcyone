@@ -1,0 +1,40 @@
+/* moder-enterprisess-css-start */
+.morder_enterprise .title_box { max-width: 900px; margin: 0 auto 3rem auto; }
+.modernCard_item { position: relative; width: 100%; height: 100%; min-height: 400px; display: flex; flex-direction: column;justify-content:space-between; background: var(--bg_gray1); padding: 2rem 2.5rem; transition: var(--transition); border-radius: var(--br_xxs); border: 2px solid transparent; transform-style: preserve-3d; }
+.modernCard_item .card_heading { margin-bottom: .75rem;-webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; display: -webkit-box;margin-top: auto ;  }
+.modernCard_item p { -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; display: -webkit-box; }
+.modernCard_item:hover { background: var(--bg_gradient2); transition: var(--transition); box-shadow: var(--boxshadow4); border: var(--border_white); border-width: 1px; }
+.modernCard_item:hover .card_heading, .modernCard_item:hover p { color: var(--text_white); transition: var(--transition); }
+.modern_slider{position: relative;height: auto;cursor: grab;}
+.modern_slider .slick-slide{padding: 0rem 0.5rem;}
+@media screen and (max-width: 1600px){
+    .modernCard_item{padding: 1.75rem 2rem;}
+}
+@media screen and (max-width: 1400px) {
+    .morder_enterprise .title_box { margin: 0 auto 2rem auto; }
+    .modernCard_item{padding: 1.25rem 1.5rem;}
+}
+@media screen and (max-width: 1200px) {
+    .morder_enterprise .title_box { max-width: 100%; }
+    .modernCard_item .card_heading{margin-bottom: .5rem;}
+}
+@media screen and (max-width: 991px) {
+    .morder_enterprise .title_box { margin: 0 auto 1.75rem auto; }
+    .modernCard_item{padding: 1rem 1.25rem;}
+}
+@media screen and (max-width: 767px) {
+    .morder_enterprise .title_box { margin: 0 auto 1.5rem auto; }
+}
+@media screen and (max-width: 576px) {
+    .morder_enterprise .title_box { margin: 0 auto 1.25rem auto; }
+    .modernCard_item{padding: 1rem;}
+}
+/* moder-enterprisess-css-end */
+
+
+
+/* @media screen and (max-width: 1400px){.morder_enterprise .title_box{margin: 0 auto 2rem auto;}}
+@media screen and (max-width: 1200px){ .morder_enterprise .title_box{max-width: 100%;} } 
+@media screen and (max-width: 991px){.morder_enterprise .title_box{margin: 0 auto 1.75rem auto;}}
+@media screen and (max-width: 767px){.morder_enterprise .title_box{margin: 0 auto 1.5rem auto;}}
+@media screen and (max-width: 576px){.morder_enterprise .title_box{margin: 0 auto 1.25rem auto;}} */

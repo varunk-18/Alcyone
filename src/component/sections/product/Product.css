@@ -1,0 +1,4 @@
+/* our-product-css-start */
+.product_img { width: 100%; height: auto; position: relative; }
+.product_img img { width: 100%; height: auto; object-fit: contain; object-position: center; }
+/* our-product-css-end */

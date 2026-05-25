@@ -1,0 +1,16 @@
+/* innerBanner-css-start */
+.innnerBanner { width: 100%; height: auto; min-height: 70vh; min-height: 70vh; display: flex; align-items: end; justify-content: center; padding-bottom: 10rem; background-repeat: no-repeat; background-position: center; background-size:cover; background-attachment: fixed; }
+.innnerBanner .hero_content p { font-size: var(--fs_xxl); }
+@media screen and (max-width: 1600px){
+    .innnerBanner{padding-bottom: 9rem;min-height: 65vh;min-height: 65dvh;}
+    .innnerBanner .hero_content p{font-size: var(--fs_xl);}
+}
+@media screen and (max-width: 1200px){
+    .innnerBanner{padding-bottom: 8rem;min-height: 50vh;min-height: 50dvh;}
+    .innnerBanner .hero_content p{font-size: var(--fs_lg);}
+}
+@media screen and (max-width: 767px){
+    .innnerBanner{padding-bottom: 3rem;min-height: 40vh;min-height: 40dvh;align-items: center;}
+    .innnerBanner .hero_content p{font-size: var(--fs_md);}
+}
+/* innerBanner-css-end */

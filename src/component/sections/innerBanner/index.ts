@@ -1,0 +1,1 @@
+export {default as Innerbanner} from "./InnerBanner"

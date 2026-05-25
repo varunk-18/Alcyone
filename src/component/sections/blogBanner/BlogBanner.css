@@ -1,0 +1,9 @@
+/* blogBanner-css-start */
+.blog-banner { width: 100%; height: auto; position: relative; min-height: 55vh; min-height: 55dvh; background-repeat: no-repeat; background-size: cover; background-position: center; }
+@media screen and (max-width: 991px){
+    .blog-banner {min-height: 40vh;min-height: 40dvh;}
+}
+@media screen and (max-width: 767px){
+    .blog-banner {min-height: 30vh;min-height: 30dvh;}
+}
+/* blogBanner-css-end */

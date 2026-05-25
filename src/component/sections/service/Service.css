@@ -1,0 +1,72 @@
+/* service-css-start */
+.service_grid { width: 100%; height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 80px; }
+.service_item { width: 100%; height: auto; position: relative; transition: var(--transition2); overflow: hidden; padding: .5rem 4rem 4rem .5rem; }
+.service_item:before{content: '';position:absolute;width: calc(100% - 4rem); height:calc(100% - 4rem);bottom: 0;right: 0;background-image: url('../../../assets/image/service_back.png');background-repeat: no-repeat;background-size: cover;background-position: center;}
+.service_item .img_box {  position: absolute; z-index: 1; width: calc(100% - 4rem); height:calc(100% - 4rem); border-radius: var(--br_xs); overflow: hidden; left: 0; top: 0; transition: var(--transition2); display: flex; align-items: end; justify-content: end; }
+.service_item:hover .img_box { transform: translateX(-100%); transition: var(--transition2); animation-name: fadeLeft; animation-duration: 4s; animation-iteration-count: 3; }
+.service_item .img_box img { transition: var(--transitiom1); }
+.service_item .service_img { width: 100%; height: 100%; margin-bottom: 0; position: absolute; inset: 0; transition: var(--transition2);border-radius: var(--br_xs);overflow: hidden; }
+.service_item .heading_box { transition: var(--transition2); position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; padding: .6rem 1.5rem .6rem 2.5rem;  }
+.service_item .heading_box:before { width: 100%; content: ''; position: absolute; border-bottom: var(--border_blue); border-bottom-width: 52px; top: 0;right: 0; border-left: 30px solid transparent; z-index: 2; transition: var(--transition); }
+.service_item .heading_box:after { width: 100%; content: ''; position: absolute; border-bottom: var(--border_white); border-bottom-width: 52px; border-left: 30px solid transparent; z-index: 1; transition: var(--transition); top: -1px; right: 1px; }
+.service_item .service_heading { color: var(--text_white); font-size: var(--fs_xxl); line-height: normal; text-transform: capitalize; font-weight: var(--fw_600); transition: var(--transition2); position: relative; z-index: 2; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; display: -webkit-box; }
+.service_item .service_content { padding: 2rem; width: 100%; height: 100%; position: relative; background-color: var(--bg_white); border-radius: var(--br_xs); box-shadow: var(--boxshadow4); transition: var(--transition2); }
+.service_item .content_head { width: 100%; height: auto; transform: translateY(10px); display: flex; align-items: center; margin-bottom: 1.5rem; gap: 1rem; transition: var(--transition2); }
+.service_item .service_icon { width: 3rem; height: 3rem; transition: var(--transition2); }
+.service_item .service_icon img { width: 100%; height: auto; object-fit: contain; object-position: center; transition: var(--transition2); }
+.service_item .service_content .service_heading { -webkit-line-clamp: 2; background: var(--text_gradient2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: transparent;transition: var(--transition2); }
+.service_item .service_content p { font-size: var(--fs_md); color: var(--text_gray); line-height: 1.8; transition: var(--transition2); transform: translateY(10px); -webkit-line-clamp: 10; -webkit-box-orient: vertical; overflow: hidden; display: -webkit-box; }
+.service_item:hover .content_head, .service_item:hover .service_content p{transition: var(--transition2);transform: translateY(0px);}
+@keyframes fadeLeft { 0% { opacity: 1; transition: var(--transition2); } 25% { opacity: .4; transition: var(--transition2); } 50% { opacity: .2; transition: var(--transition2); } 100% { opacity: .0; transition: var(--transition2); } }
+.service .slick-slide { padding: 0 25px; box-sizing: border-box; }
+.service .slick-track{padding:50px 0;}
+.service .slick-slider .btn_arrow { position: absolute; top: 50%; transform: translateY(-50%);background-color: transparent; }
+.service .slick-slider .btn_arrow.left { left: -3rem; }
+.service .slick-slider .btn_arrow.right { right: -3rem; }
+.service .slick-slider .slick-center { padding-top: 70px !important; }
+@media screen and (max-width: 1600px) {
+    .service .slick-track { padding: 2rem 0rem; }
+    .service .slick-slide { padding: 0rem 1.25rem; }
+    .service_item { padding: .5rem 3rem 3rem .5rem; }
+    .service_item .img_box, .service_item:before { width: calc(100% - 3rem); height: calc(100% - 3rem); }
+    .service_item .service_heading { font-size: var(--fs_xl); }
+    .service_item .content_head { margin-bottom: 1rem; }
+    .service_item .service_content { padding: 1.5rem; }
+    .service_item .service_icon { width: 2.5rem; height: 2.5rem; }
+    .service_item .heading_box { padding: .6rem 1rem .6rem 2rem; }
+}
+@media screen and (max-width: 1400px) {
+    .service_item { padding: .5rem 2rem 2rem .2rem; }
+    .service_item .img_box, .service_item:before { width: calc(100% - 2rem); height: calc(100% - 2rem); }
+    .service_item .service_heading { font-size: var(--fs_lg); }
+    .service_item .content_head { margin-bottom: 1rem; }
+    .service_item .service_content { padding: 1.25rem; }
+    .service_item .service_icon { width: 2.25rem; height: 2.25rem; }
+    .service .slick-slider .slick-center { padding-top: 50px !important; }
+}
+@media screen and (max-width: 1200px) {
+    .service .slick-track { padding: 1rem 0rem; }
+    .service .slick-slide { padding: 0rem 1rem; }
+    .service_item { padding: .5rem 1.5rem 1.5rem .2rem; }
+    .service_item .img_box, .service_item:before { width: calc(100% - 1.5rem); height: calc(100% - 1.5rem); }
+    .service_item .service_heading { font-size: var(--fs_md); }
+    .service_item .content_head { margin-bottom: .75rem; }
+    .service_item .service_content p { font-size: var(--fs_sm); }
+    .service_item .service_content { padding: 1rem; }
+    .service_item .service_icon { width: 2rem; height: 2rem; }
+    .service_item .heading_box { padding: .4rem .6rem .4rem 2rem; }
+    .service .slick-slider .slick-center { padding-top: 40px !important; }
+}
+@media screen and (max-width: 991px){
+    .service .slick-slider .slick-center { padding-top: 0px !important; }
+}
+@media screen and (max-width: 767px) {
+    .service .slick-slide { padding: 0rem .75rem; }
+    .service .slick-slider .btn_arrow { bottom: 0rem; top: unset; transform: unset; }
+    .service .slick-slider .btn_arrow.right { right: 42%; transform: translateX(58%); }
+    .service .slick-slider .btn_arrow.left { left: 42%; transform: translateX(-58%); }
+}
+/* service-css-emnd */
+
+
+

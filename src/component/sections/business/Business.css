@@ -1,0 +1,27 @@
+/* business-slider-css-start */
+.why_choose{background-color: var(--bg_gray2);}
+.business_slider { position: relative; height: auto;cursor: grab;}
+.business_item { width: 100%; height: 100%; background-color: var(--bg_white); position: relative; overflow: hidden; border-radius: var(--br_xxs); flex: 0 0 calc(25% - .6rem); }
+.business_item .business_img { margin: 0; width: 100%; height: 330px; overflow: hidden; }
+.business_item .business_content { padding: 2rem 2rem 3rem 2rem; text-align: center; position: relative; width: 100%; height: auto; }
+.business_slider .slick-slide { padding:0rem .5rem; }
+
+@media screen and (max-width: 1600px) {
+    .business_item .business_img{height: 300px;}
+    .business_item .business_content {padding: 1.5rem 1.5rem 2.5rem 1.5rem;}
+}
+@media screen and (max-width: 1400px) {
+    .business_item .business_img{height: 250px;}
+    .business_content .card_heading{margin-bottom: .75rem;}
+}
+@media screen and (max-width: 1200px) {
+    .business_slider{width: 100%;}
+    .business_item .business_content {padding: 1.25rem 1.25rem 2.25rem 1.25rem;}
+}
+@media screen and (max-width: 991px){
+   .business_content .card_heading{margin-bottom: .5rem;}
+}
+@media screen and (max-width: 991px){
+    .business_item .business_content{padding: 1rem 1rem 1.5rem 1rem;}
+}
+/* business-slider-css-end*/

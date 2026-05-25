@@ -1,0 +1,35 @@
+/* build-expert-csss-start */
+.build_expert{overflow-x: unset;padding: 0;}
+.build, .expert { padding: 3rem 0rem;background-repeat: no-repeat;background-size: cover;background-position: center;background-attachment: fixed; }
+.build .title_box { position: sticky; top: 100px; }
+.build .section_title, .expert .section_title, .build .title_box p, .expert .title_box p{color: var(--text_white);}
+.build_box { position: relative; z-index: 1; width: 100%; height: auto; min-height: 700px; background-color: var(--bg_lightblue); padding: 2rem; border-radius: 500px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.build_box .build_item { width: 100%; flex: auto; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 1rem; border-bottom: var(--border_white); }
+.build_box .build_item:last-child { border-bottom: none; }
+.build_box .build_heading { font-size: 2rem; line-height: normal; font-weight: var(--fw_700); color: var(--text_white); text-transform: capitalize; }
+.build_box p { color: var(--text_white); margin-bottom: 1rem; }
+.build_box .connect_btn{color: var(--text_white);}
+.build_box .btn_arrow{color: var(--text_white);border: var(--border_white);}
+.rope_box {position: absolute;width: auto;max-width: 350px;height:auto;left: 55%;top: 0;transform: translateX(-45%);transition: var(--transition);}
+.rope_box .rope_img { margin-bottom: 0; width: 100%; height: auto; transition: var(--transition); }
+.rope_box .rope_img img { width: 100%; height: 100%; object-fit: contain; object-position: center;transform-style: preserve-3d;transition: var(--transition); }
+.img_box { width: 100%; height: auto; position: relative; }
+.img_box .expert_img{margin-bottom: 0;width: 100%;height: auto;transition: var(--transition);}
+.img_box .expert_img img { width: 100%; height: auto; object-fit: contain; object-position: center; }
+@media screen and (max-width: 1400px) {
+    .build_box { padding: 1.5rem; min-height: 600px; }
+    .build_box .build_heading { font-size: var(--fs_xxl); }
+}
+@media screen and (max-width: 1200px) {
+    .build_box .build_item { gap: .75rem; }
+    .build_box p{margin-bottom: .75rem;}
+}
+@media screen and (max-width: 767px) {
+    .build_box { padding: 1.25rem; min-height: 500px; }
+    .connect_btn{font-size: var(--fs_xs);}
+}
+@media screen and (max-width: 576px) {
+    .expert .csmt_row { flex-direction: column-reverse; }
+    .expert .title_box { text-align: center; }
+}
+/* build-expert-csss-end */

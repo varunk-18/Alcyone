@@ -1,0 +1,13 @@
+/* let-build-section-start */
+.lets-build { background: var(--bg_gradient3); }
+.build_content { position: relative; z-index: 1; width: 100%; height: auto; text-align: center; }
+.build_content .main_heading { text-transform: uppercase; margin-bottom: .75rem; }
+.build_content p { font-size: var(--fs_xxl); color: var(--text_white); margin-bottom: 1.8rem; }
+@media screen and (max-width: 1600px) { .build_content p { font-size: var(--fs_xl);} }
+@media screen and (max-width: 1200px) {
+  .build_content .main_heading{margin-bottom: .5rem;}
+  .build_content p { font-size: var(--fs_lg);margin-bottom: 1.5rem;}
+}
+@media screen and (max-width: 991px){.build_content p {margin-bottom: 1.25rem;}}
+@media screen and (max-width: 767px) { .build_content p { font-size: var(--fs_md);} }
+/* let-build-section-end*/

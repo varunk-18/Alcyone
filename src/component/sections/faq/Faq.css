@@ -1,0 +1,14 @@
+/* faq-css-satrt */
+.csmt_accordition .accordion-item { margin-bottom: 1rem; border: none !important; box-shadow: var(--boxshadow6); border-radius: var(--br_xxs); position: relative; transition: var(--transition); overflow: hidden; }
+.csmt_accordition .accordion-item:last-child { margin-bottom: 0; }
+.csmt_accordition .accordion-body { padding: 0rem 1.5rem 1.5rem 1.5rem; position: relative; }
+.csmt_accordition .accordion-button { padding: 1.5rem; border-radius: var(--br_xxs); background-color: var(--bg_white) !important; box-shadow: none !important; font-size: var(--fs_xl); line-height: 1.2; color: var(--text_dark); font-weight: var(--fw_600); font-family: var(--body_font); transition: var(--transition); }
+@media screen and (max-width: 1200px){
+   .csmt_accordition .accordion-button{ font-size: var(--fs_lg); padding: 1.1rem; }
+   .csmt_accordition .accordion-body{padding: 0rem 1.1rem 1.1rem 1.1rem;}
+}
+@media screen and (max-width: 767px){
+   .csmt_accordition .accordion-button{ font-size: var(--fs_md); padding: 1rem; }
+   .csmt_accordition .accordion-body{padding: 0rem 1rem 1rem 1rem;}
+}
+/* faq-css-end */

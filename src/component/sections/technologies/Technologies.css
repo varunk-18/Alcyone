@@ -1,0 +1,35 @@
+/* technology-css-start */
+.technology { background-repeat: no-repeat; background-size: cover; background-position: center; background-attachment: fixed; }
+.technology .title_box{text-align: center; max-width: 800px;margin: 0 auto 3rem auto;}
+.tech_grid { position: relative; width: 100%; height: auto; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2.5rem; }
+.tech_griditem { width: 100%; height: auto; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; }
+.tech_box { width: 100%; height: 180px; padding: 1rem; transition: var(--transition); display: inline-flex; align-items: center; justify-content: center; position: relative; background-color: var(--bg_white); box-shadow: var(--boxshadow1); border-radius: var(--br_xxl); }
+.tech_box img{width: 100%;height: 100%;object-fit: contain;object-position: center;max-width: 100px;}
+.tech_box:hover{transition: var(--transition);box-shadow: var(--boxshadow3);}
+.technology .slick-track{display: flex;gap: 2rem;padding:1rem 0;}
+@media screen and (max-width: 1600px) {
+}
+@media screen and (max-width: 1400px) {
+    .tech_box{height: 200px; border-radius: var(--br_md);}
+    .technology .title_box{margin: 0 auto 2rem auto;}
+    .technology .slick-track { gap: 1.5rem; padding: .75rem; }
+ }
+@media screen and (max-width: 1200px){
+    .tech_box{height: 180px;}
+} 
+@media screen and (max-width: 991px) {
+    .tech_box{height: 160px; padding: 1.5rem;}
+    .technology .title_box{margin: 0 auto 1.75rem auto;}
+    .technology .slick-track { gap: 1.25rem; padding: .6125rem; }
+}
+@media screen and (max-width: 767px){
+    .tech_box{height: 120px;}
+    .technology .title_box{margin: 0 auto 1.5rem auto;}
+    .technology .slick-track { gap: 1rem; padding:.5rem; }
+}
+@media screen and (max-width: 576px){
+   .tech_box{ border-radius: var(--br_xs);}
+   .technology .title_box{margin: 0 auto 1.25rem auto;}
+}
+/* technology-css-end */
+

@@ -1,0 +1,32 @@
+/* contact-css-start */
+.contact_form{ background-color: var(--bg_gray2); }
+.contactForm { width: 100%; height: auto; position: relative; z-index: 1; background-color: var(--bg_white); padding: 3rem; border-radius: var(--br_md); box-shadow: var(--boxshadow7); transition: var(--transition); margin-top: -72px; }
+.contactForm .form_head { position: relative; width: 100%; height: auto; margin-bottom: 2rem; }
+.contactForm .form_heading { font-size: 2rem; font-weight: var(--fw_700); color: var(--text_black); line-height: 1.2; text-transform: capitalize; }
+.contactForm .form-group { width: 100%; height: auto; padding-bottom: 1rem; position: relative; }
+.contactForm label { font-size: var(--fs_sm); line-height: 1.2; text-transform: capitalize; font-weight: var(--fw_500); color: var(--text_gray); margin-bottom: .4rem; transition: var(--transition); }
+.contactForm .form-control, .contactForm .form-select { width: 100%; height: 3rem; padding: .7rem 1rem; border: var(--border_gray); font-size: var(--fs_md); line-height: 1; color: var(--text_black); font-weight: var(--fw_500); transition: var(--transition); border-radius: var(--br_xxs); background-color: var(--bg_white); }
+.contactForm .form-control::placeholder{ font-weight: var(--fw_400); color: var(--text_gray); transition: var(--transition); }
+.contactForm textarea.form-control{ height: 150px; resize: none; }
+.contactForm .form-control:focus, .contactForm .form-select:focus { border: 1px solid transparent; box-shadow: var(--boxshadow4); transition: var(--transition); }
+@media screen and (max-width: 1400px){
+    .contactForm{padding: 2rem;}
+    .contactForm .form_heading{font-size: var(--fs_xxl);}
+}
+@media screen and (max-width: 1200px){
+    .contactForm .form_head{margin-bottom: 1.5rem;}
+    .contactForm .form-control, .contactForm .form-select{font-size: var(--fs_sm);height: 2.5rem;}
+}
+@media screen and (max-width: 991px){
+    .contactForm .form_head{margin-bottom: 1.25rem;}
+    .contactForm{border-radius: var(--br_xs);padding: 1.5rem;}
+    .contactForm .form-control, .contactForm .form-select{border-radius: .25rem;}
+}
+@media screen and (max-width: 767px){
+   .contactForm .form_head{margin-bottom: 1rem;}
+   .contactForm .form_heading{font-size: var(--fs_xl);}
+}
+@media screen and (max-width: 576px){
+   .contactForm{padding:1.5rem 1rem;}
+}
+/* contact-css-end */

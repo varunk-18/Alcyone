@@ -1,0 +1,7 @@
+export {default as CloudServices} from "./CloudServices"
+export {default as AiMlServices} from "./AiMlServices"
+export {default as EmbeddedSoftware} from "./EmbeddedSoftware"
+export {default as ItOpreation} from "./ItOpreation"
+export {default as DigitalSoftware} from "./DigitalSoftware"
+export {default as DataAnalytics} from "./DataAnalytics"
+export {default as EnterprisePlatform} from "./EnterprisePlatform"

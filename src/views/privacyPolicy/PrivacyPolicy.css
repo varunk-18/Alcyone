@@ -1,0 +1,44 @@
+/* privacy-policy-css-start */
+.privacy_policy { background-color: var(--bg_gray2); }
+.privacy_content { width: 100%; height: auto; position: relative; padding: 3rem; background-color: var(--bg_white); border-radius: var(--br_xxl); margin-top: -80px; transition: var(--transition); counter-reset: counterNum; }
+.privacy_item { position: relative; width: 100%; height: auto; margin-bottom: 1.25rem; transition: var(--transition); }
+.privacy_item:last-child { margin-bottom: 0; }
+.privacy_item .heading_area { position: relative; width: 100%; height: auto; margin-bottom: .75rem; padding-left: 1.75rem; }
+.privacy_item .card_heading { margin-bottom: 0; }
+.privacy_item .heading_area:before { content: counter(counterNum)"."; counter-increment: counterNum; transition: var(--transition); font-size: var(--fs_xxl); line-height: 1.3; color: var(--text_dark); font-weight: var(--fw_700); text-transform: capitalize; position: absolute; left: 0; font-family: var(--heading_font); }
+.privacy_item p { margin-bottom: .75rem; }
+.privacy_item p:last-child { margin-bottom: 0; }
+.privacy_item .privacy_subItem { margin-bottom: 1rem; width: 100%; height: auto; position: relative; }
+.privacy_item .privacy_subItem:last-child { margin-bottom: 0; }
+.privacy_item .privacy_heading { transition: var(--transition); font-size: var(--fs_xl); line-height: 1.3; color: var(--text_dark); font-weight: var(--fw_700); text-transform: capitalize; margin-bottom: .75rem; }
+.privacy_item  .privacy_list { padding-left: 20px; list-style: upper-roman; }
+.privacy_item .privacy_list li { font-size: var(--fs_lg); line-height: 1.4; font-weight: var(--fw_400); color: var(--text_dark); margin-bottom: .75rem; transition: var(--transition); }
+.privacy_item .privacy_list li:last-child { margin-bottom: 0rem; }
+@media screen and (max-width: 1600px){
+    .privacy_item .heading_area:before{font-size: var(--fs_xl);}
+    .privacy_item .privacy_heading{font-size: var(--fs_lg);}
+}
+@media screen and (max-width: 1400px){
+    .privacy_content{padding: 2rem;}
+    .privacy_item .privacy_list li{font-size: var(--fs_md);}
+    .privacy_item{margin-bottom: 1rem;}
+    .privacy_item .heading_area { padding-left: 1.5rem;margin-bottom: .5rem; }
+    .privacy_item p, .privacy_item .privacy_heading, .privacy_item .privacy_list li{margin-bottom: .5rem;}
+    .privacy_item .privacy_subItem{margin-bottom: .75rem;}
+}
+@media screen and (max-width: 1200px){
+    .privacy_item .privacy_list li{font-size: var(--fs_sm);}
+    .privacy_item .heading_area:before{font-size: var(--fs_lg);}
+    .privacy_item .privacy_heading{font-size: var(--fs_md);}
+}
+@media screen and (max-width: 991px){
+    .privacy_content{border-radius: var(--br_xs);padding: 1.5rem;}
+    .privacy_item .heading_area { padding-left: 1rem; margin-bottom: .25rem; }
+    .privacy_item .privacy_heading{margin-bottom: .25rem;}
+}
+@media screen and (max-width: 576px) {
+    .privacy_content { padding: 1.5rem 1rem; }
+    .privacy_item .heading_area:before { font-size: var(--fs_sm); }
+    .privacy_item .privacy_heading { font-size: var(--fs_sm); }
+}
+/* privacy-policy-css-end */

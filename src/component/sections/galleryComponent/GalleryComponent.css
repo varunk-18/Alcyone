@@ -1,0 +1,41 @@
+/* gallery-css-satrt */
+.gallery_content .nav-tabs { margin: 0 auto 2rem auto; border: none !important;  }
+.gallery_content .nav-tabs .nav-link { min-width: 220px; border: none; font-size: var(--fs_xl); text-transform: capitalize; font-weight: var(--fw_600); color: var(--text_dark); transition: var(--transition); background-color: var(--bg_white); box-shadow: var(--boxshadow4) !important; padding: .8rem 1.5rem; display: inline-flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
+.gallery_content .nav-tabs .nav-link:hover { transition: var(--transition); background: var(--text_gradient2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.gallery_content .nav-tabs .nav-link.active { transition: var(--transition); background: var(--bg_gradient2); color: var(--text_white);-webkit-background-clip: unset; -webkit-text-fill-color:unset; }
+.gallery_content .nav-item:first-child .nav-link { border-radius: 30px 0px 0px 30px; }
+.gallery_content .nav-item:last-child .nav-link { border-radius: 0px 30px 30px 0px; }
+.gallery_content { width: 100%; height: auto; position: relative; }
+.gallery_list { width: 100%; height: auto; position: relative; column-count: 4; column-gap: 1.25rem; list-style: none; transition: var(--transition); }
+.gallery_item { break-inside: avoid; margin-bottom: 1.25rem; transition: var(--transition); width: 100%; height: auto; }
+.gallery_item .gallery_img { width: 100%; height: auto; display: block; overflow: hidden; transition: var(--transition); position: relative; }
+.gallery_item .gallery_img img { transition: var(--transition); transform: scale(1); }
+.gallery_item .gallery_img:hover img { transition: var(--transition); transform: scale(1.15); }
+@media screen and (max-width: 1600px){
+  .gallery_content .nav-tabs .nav-link{font-size: var(--fs_lg); min-width: 200px; padding: .7rem 1.5rem;} 
+}
+@media screen and (max-width: 1400px){
+  .gallery_list{gap: 1rem;}
+  .gallery_item{margin-bottom: 1rem;}
+  .gallery_content .nav-tabs .nav-link{ min-width: 180px; padding: .6rem 1.25rem;}  
+}
+@media screen and (max-width: 1200px){
+  .gallery_content .nav-tabs .nav-link{font-size: var(--fs_md);}  
+}
+@media screen and (max-width: 991px){
+  .gallery_list{gap: .75rem;column-count: 3;}
+  .gallery_item{margin-bottom: .75rem;}
+  .gallery_content .nav-tabs .nav-link{padding: .5rem 1rem;}
+  .gallery_content .nav-tabs{margin: 0 auto 1.5rem auto;}
+  .gallery_content .nav-tabs .nav-link{font-size: var(--fs_md); min-width: 160px; padding: .6rem 1rem;} 
+}
+@media screen and (max-width: 767px){
+  .gallery_list{gap: .5rem;}
+  .gallery_item{margin-bottom: .5rem;}
+  .gallery_content .nav-tabs .nav-link{font-size: var(--fs_sm); min-width: unset; padding: .6rem 1.5rem;}
+}
+@media screen and (max-width: 576px){
+  .gallery_list{gap: .3rem;}
+  .gallery_item{margin-bottom: .3rem;}
+}
+/* gallery-css-end */
